@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: laslog-backend-gateway
+  cloud:
+    nacos:
+      username: ${NACOS_USERNAME:nacos}
+      password: ${NACOS_PASSWORD:nacos}
+      discovery:
+        server-addr: ${NACOS_SERVER_ADDR:192.168.0.81:8848}
+        fail-fast: ${NACOS_DISCOVERY_FAIL_FAST:true}
+      config:
+        enabled: false
+        import-check:
+          enabled: false
